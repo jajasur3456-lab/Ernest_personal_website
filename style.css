@@ -1,0 +1,56 @@
+body {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Nav Hover Effects */
+nav a {
+    position: relative;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: #1d4ed8;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* Profile Image custom shadow */
+#home img {
+    filter: grayscale(100%);
+    transition: all 0.5s ease;
+}
+
+#home img:hover {
+    filter: grayscale(0%);
+    transform: translateY(-5px);
+}
+
+/* Resume Item hover */
+#resume .bg-white:hover {
+    transform: translateX(5px);
+    transition: transform 0.3s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    nav .flex {
+        gap: 1rem;
+    }
+    
+    nav a {
+        font-size: 8px;
+    }
+
+    #home {
+        text-align: center;
+    }
+}
